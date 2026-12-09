@@ -89,7 +89,8 @@ def penalty(injuries, team, game_date):
         return 0.0, ""
     game_date = pd.to_datetime(game_date).normalize()
     rows = injuries[(injuries.team == team)
-                    & (injuries.date.isna() | (injuries.date == game_date))]
+                    & (injuries.date.isna() | (injuries.date == game_date))
+                    & (injuries.penalty != 0)]          # 0 = "he's playing" override
     if rows.empty:
         return 0.0, ""
     label = ", ".join(f"{p or '?'} (-{v:g})" for p, v in zip(rows.player, rows.penalty))

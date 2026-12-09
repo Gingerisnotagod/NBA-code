@@ -21,6 +21,7 @@ import sys
 import backtest as backtest_mod
 import data
 import features
+import auto_injuries
 import injuries as injuries_mod
 import models
 import predict
@@ -66,6 +67,8 @@ def parse_args():
                      help="don't log this run's picks to picks_log.csv")
     act.add_argument("--injuries", default="injuries.csv",
                      help="manual injury file (see injuries.py); 'none' to ignore")
+    act.add_argument("--no-auto-injuries", action="store_true",
+                     help="don't pull injuries from ESPN; use injuries.csv only")
 
     args = p.parse_args()
     if not any([args.upcoming, args.backtest, args.rankings, args.game, args.score]):
@@ -101,6 +104,8 @@ def main():
         inj = injuries_mod.load(args.injuries, known_teams=current_names)
         if len(inj):
             print(f"injury adjustments loaded: {len(inj)} player(s)")
+    if not args.no_auto_injuries and (args.upcoming or args.game):
+        inj = auto_injuries.load(current_names, manual=inj)
 
     if args.score:
         tracker.score(games)

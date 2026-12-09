@@ -1,0 +1,271 @@
+# player,tier   (tier: top5 top15 top30 top60 top120 bench, or a number)
+# Starter list: Claude's best guesses from what it knew as of mid-2026, so rookies and
+# anyone whose role changed may be off. Change any you disagree with and add players
+# as they come up. Anyone NOT listed counts as bench (10). Team doesn't matter here.
+player,tier
+# --- top5 ---
+Nikola Jokic,top5
+Shai Gilgeous-Alexander,top5
+Giannis Antetokounmpo,top5
+Luka Doncic,top5
+Victor Wembanyama,top5
+# --- top15 ---
+Anthony Edwards,top15
+Jayson Tatum,top15
+Donovan Mitchell,top15
+Jalen Brunson,top15
+Cade Cunningham,top15
+Tyrese Haliburton,top15
+Stephen Curry,top15
+Jaylen Brown,top15
+Kevin Durant,top15
+Anthony Davis,top15
+Evan Mobley,top15
+Jalen Williams,top15
+# --- top30 ---
+LeBron James,top30
+Devin Booker,top30
+Karl-Anthony Towns,top30
+Tyrese Maxey,top30
+Joel Embiid,top30
+Kawhi Leonard,top30
+Domantas Sabonis,top30
+Pascal Siakam,top30
+Trae Young,top30
+Paolo Banchero,top30
+Ja Morant,top30
+Bam Adebayo,top30
+Alperen Sengun,top30
+Jamal Murray,top30
+Zion Williamson,top30
+De'Aaron Fox,top30
+Chet Holmgren,top30
+Scottie Barnes,top30
+Franz Wagner,top30
+Jaren Jackson Jr.,top30
+Derrick White,top30
+James Harden,top30
+Darius Garland,top30
+Amen Thompson,top30
+# --- top60 ---
+Jimmy Butler III,top60
+Kristaps Porzingis,top60
+Damian Lillard,top60
+Mikal Bridges,top60
+OG Anunoby,top60
+Jalen Johnson,top60
+LaMelo Ball,top60
+Lauri Markkanen,top60
+Desmond Bane,top60
+Jalen Duren,top60
+Ivica Zubac,top60
+Josh Giddey,top60
+Coby White,top60
+Zach LaVine,top60
+DeMar DeRozan,top60
+Brandon Ingram,top60
+Norman Powell,top60
+Tyler Herro,top60
+Rudy Gobert,top60
+Julius Randle,top60
+Aaron Gordon,top60
+Michael Porter Jr.,top60
+Myles Turner,top60
+Dyson Daniels,top60
+Cooper Flagg,top60
+Stephon Castle,top60
+Austin Reaves,top60
+Jarrett Allen,top60
+Deni Avdija,top60
+Kyrie Irving,top60
+Josh Hart,top60
+Shaedon Sharpe,top60
+Paul George,top60
+Jrue Holiday,top60
+Trey Murphy III,top60
+Brandon Miller,top60
+Jalen Suggs,top60
+Payton Pritchard,top60
+Ausar Thompson,top60
+Jaden McDaniels,top60
+Alex Sarr,top60
+Matas Buzelis,top60
+Jalen Green,top60
+Deandre Ayton,top60
+Anfernee Simons,top60
+# --- top120 ---
+Bradley Beal,top120
+Klay Thompson,top120
+Kon Knueppel,top120
+Dylan Harper,top120
+Ace Bailey,top120
+VJ Edgecombe,top120
+Devin Vassell,top120
+Keldon Johnson,top120
+Jabari Smith Jr.,top120
+Walker Kessler,top120
+Collin Sexton,top120
+Malik Monk,top120
+Nic Claxton,top120
+Jusuf Nurkic,top120
+Mark Williams,top120
+Max Strus,top120
+Donte DiVincenzo,top120
+Moses Moody,top120
+Herbert Jones,top120
+Andrew Wiggins,top120
+Jonathan Kuminga,top120
+Brandin Podziemski,top120
+Draymond Green,top120
+Tobias Harris,top120
+Christian Braun,top120
+Naz Reid,top120
+Isaiah Hartenstein,top120
+Fred VanVleet,top120
+Bennedict Mathurin,top120
+Andrew Nembhard,top120
+Aaron Nesmith,top120
+Immanuel Quickley,top120
+RJ Barrett,top120
+Jakob Poeltl,top120
+Cam Thomas,top120
+Luguentz Dort,top120
+Alex Caruso,top120
+Zaccharie Risacher,top120
+Nikola Vucevic,top120
+Keegan Murray,top120
+Onyeka Okongwu,top120
+Kel'el Ware,top120
+Donovan Clingan,top120
+Scoot Henderson,top120
+Bilal Coulibaly,top120
+Toumani Camara,top120
+Jerami Grant,top120
+Miles Bridges,top120
+Nickeil Alexander-Walker,top120
+Dejounte Murray,top120
+Wendell Carter Jr.,top120
+Anthony Black,top120
+Kentavious Caldwell-Pope,top120
+Zach Edey,top120
+Santi Aldama,top120
+Jaime Jaquez Jr.,top120
+Nikola Jovic,top120
+Cason Wallace,top120
+Aaron Wiggins,top120
+Isaiah Joe,top120
+Sam Hauser,top120
+Mitchell Robinson,top120
+Miles McBride,top120
+Rui Hachimura,top120
+Marcus Smart,top120
+Cameron Johnson,top120
+Quentin Grimes,top120
+Ayo Dosunmu,top120
+Kevin Huerter,top120
+Bobby Portis,top120
+Brook Lopez,top120
+Kyle Kuzma,top120
+Jordan Poole,top120
+Tre Jones,top120
+Dennis Schroder,top120
+Mike Conley,top120
+Al Horford,top120
+Clint Capela,top120
+Vince Williams Jr.,top120
+AJ Dybantsa,top120
+Darryn Peterson,top120
+Cameron Boozer,top120
+De'Andre Hunter,top120
+Lonzo Ball,top120
+Dereck Lively II,top120
+Daniel Gafford,top120
+P.J. Washington,top120
+Naji Marshall,top120
+Max Christie,top120
+Peyton Watson,top120
+Bruce Brown,top120
+Tim Hardaway Jr.,top120
+Jonas Valanciunas,top120
+Jaden Ivey,top120
+Ron Holland,top120
+Duncan Robinson,top120
+Isaiah Stewart,top120
+Buddy Hield,top120
+De'Anthony Melton,top120
+Gary Payton II,top120
+Tari Eason,top120
+Reed Sheppard,top120
+Steven Adams,top120
+Dorian Finney-Smith,top120
+Obi Toppin,top120
+T.J. McConnell,top120
+Jarace Walker,top120
+John Collins,top120
+Derrick Jones Jr.,top120
+Kris Dunn,top120
+Jarred Vanderbilt,top120
+Jaylen Wells,top120
+Cedric Coward,top120
+Ty Jerome,top120
+Davion Mitchell,top120
+Gary Trent Jr.,top120
+Kevin Porter Jr.,top120
+Terrence Shannon Jr.,top120
+Saddiq Bey,top120
+Yves Missi,top120
+Derik Queen,top120
+Jeremiah Fears,top120
+Jordan Clarkson,top120
+Ajay Mitchell,top120
+Goga Bitadze,top120
+Jonathan Isaac,top120
+Tristan da Silva,top120
+Kelly Oubre Jr.,top120
+Andre Drummond,top120
+Jared McCain,top120
+Dean Wade,top120
+Dillon Brooks,top120
+Grayson Allen,top120
+Royce O'Neale,top120
+Ryan Dunn,top120
+Collin Gillespie,top120
+Luke Kennard,top120
+Robert Williams III,top120
+Russell Westbrook,top120
+Keon Ellis,top120
+Harrison Barnes,top120
+Jeremy Sochan,top120
+Julian Champagnie,top120
+Gradey Dick,top120
+Ja'Kobe Walter,top120
+Collin Murray-Boyles,top120
+Keyonte George,top120
+Kyle Filipowski,top120
+Isaiah Collier,top120
+CJ McCollum,top120
+Khris Middleton,top120
+Bub Carrington,top120
+Kyshawn George,top120
+Neemias Queta,top120
+Day'Ron Sharpe,top120
+Noah Clowney,top120
+Terance Mann,top120
+Egor Demin,top120
+Grant Williams,top120
+Moussa Diabate,top120
+Patrick Williams,top120
+Sam Merrill,top120
+Jaylon Tyson,top120
+Caleb Martin,top120
+Caris LeVert,top120
+Ryan Rollins,top120
+Rob Dillingham,top120
+Kevon Looney,top120
+Guerschon Yabusele,top120
+Simone Fontecchio,top120
+Pelle Larsson,top120
+Kasparas Jakucionis,top120
+Vit Krejci,top120
+Corey Kispert,top120
+Khaman Maluach,top120
