@@ -1,97 +1,16 @@
+# team,player,penalty,date   -- see injuries.py for the format
+# penalty: top5=150 top15=125 top30=95 top60=60 top120=30 bench=10, or any number
+# date: blank = every game until removed; YYYY-MM-DD = that game only
 team,player,penalty,date
-ATL,CJ McCollum,top60,
-ATL,Luguentz Dort,top60,
-ATL,Mouhamed Gueye,bench,
-ATL,Henri Veesaar,bench,
-ATL,Asa Newell,bench,
-BKN,Nolan Traore,top120,
-CHA,Kon Knueppel,top30,
-CHI,Caleb Wilson,top60,
-CLE,Nae'Qwan Tomlin,bench,
-CLE,Norchad Omier,bench,
-DAL,Dereck Lively II,top120,
-DAL,Tarik Biberovic,bench,
-DAL,Sergio de Larrea,bench,
-DEN,Spencer Jones,top120,
-DET,Taurean Prince,bench,
-GSW,Jimmy Butler III,top30,
-GSW,Kristaps Porzingis,top60,
-GSW,Moses Moody,top120,
-IND,Ben Sheppard,bench,
-IND,Quenton Jackson,bench,
-LAC,Bradley Beal,top60,
-LAC,Jordan Miller,bench,
-MEM,Cameron Boozer,top60,
-MEM,Gregory Jackson,bench,
-MEM,Richie Saunders,bench,
-MIL,Myles Turner,top60,
-MIN,Anthony Edwards,top15,
-MIN,Donte DiVincenzo,top120,
-OKC,Jalen Williams,top30,
-OKC,Chet Holmgren,top30,
-OKC,Cason Wallace,top120,
-OKC,Thomas Sorber,bench,
-ORL,Paolo Banchero,top30,
-ORL,Jonathan Isaac,bench,
-ORL,Izaiyah Nelson,bench,
-ORL,Noah Penda,bench,
-PHI,Ariel Hukporti,bench,
-PHX,Mark Williams,top120,
-POR,Shaedon Sharpe,top60,
-POR,Vit Krejci,bench,
-SAC,Zach LaVine,top30,
-SAC,Ben Simmons,bench,
-SAS,Jayden Quaintance,bench,
-TOR,Kawhi Leonard,top15,
-TOR,Trayce Jackson-Davis,bench,
-UTA,Lauri Markkanen,top30,
-UTA,Jaren Jackson Jr.,top60,
-UTA,Josh Green,top120,
-WAS,Justin Champagnie,bench,
-WAS,Jamir Watkins,bench,
-WAS,Tristan Vukcevic,bench,
-LAL,Luka Doncic,75,2026-12-10
-MIA,Giannis Antetokounmpo,75,2026-12-10
-DET,Cade Cunningham,75,2026-12-10
-CLE,Evan Mobley,48,2026-12-10
-POR,Damian Lillard,48,2026-12-10
-MIN,LaMelo Ball,48,2026-12-10
-DEN,Jamal Murray,48,2026-12-10
-PHI,Jaylen Brown,30,2026-12-10
-CHI,Norman Powell,30,2026-12-10
-DET,Jalen Duren,30,2026-12-10
-POR,Jrue Holiday,30,2026-12-10
-MIN,Jaden McDaniels,30,2026-12-10
-PHX,Dejounte Murray,30,2026-12-10
-TOR,RJ Barrett,30,2026-12-10
-MEM,Ty Jerome,30,2026-12-10
-MEM,Jerami Grant,30,2026-12-10
-NOP,Bennedict Mathurin,30,2026-12-10
-NYK,OG Anunoby,15,2026-12-10
-LAL,Austin Reaves,15,2026-12-10
-MIA,Klay Thompson,15,2026-12-10
-NYK,Jordan Clarkson,15,2026-12-10
-DAL,Caleb Martin,15,2026-12-10
-OKC,Jaylin Williams,15,2026-12-10
-WAS,Deandre Ayton,15,2026-12-10
-CHI,Josh Giddey,5,2026-12-10
-LAL,Adou Thiero,5,2026-12-10
-PHI,Dean Wade,5,2026-12-10
-BKN,Moe Wagner,5,2026-12-10
-GSW,Gary Payton II,5,2026-12-10
-MIN,Jaylen Clark,5,2026-12-10
-DET,Javonte Green,5,2026-12-10
-DET,Paul Reed,5,2026-12-10
-DAL,Marcus Sasser,5,2026-12-10
-CLE,Meleek Thomas,5,2026-12-10
-IND,Johnny Furphy,5,2026-12-10
-LAC,Yanic Konan Niederhauser,5,2026-12-10
-NOP,Julian Reese,5,2026-12-10
-NOP,Karlo Matkovic,5,2026-12-10
-NYK,Dalton Knecht,5,2026-12-10
-POR,Yang Hansen,5,2026-12-10
-UTA,Svi Mykhailiuk,5,2026-12-10
-SAS,Keldon Johnson,30,2026-12-11
-SAS,Dylan Harper,30,2026-12-11
-SAS,Tobias Harris,15,2026-12-11
-SAS,Luke Kornet,15,2026-12-11
+Trail Blazers,Damian Lillard,0,
+Trail Blazers,Shaedon Sharpe,0,
+Warriors,Jimmy Butler III,0,
+Warriors,Kristaps Porzingis,0,
+Warriors,Moses Moody,0,
+Timberwolves,Donte DiVincenzo,0,
+Suns,Mark Williams,0,
+Kings,Ben Simmons,0,
+Pacers,Johnny Furphy,0,
+Wizards,Jamir Watkins,0,
+Wizards,Tristan Vukcevic,0,
+76ers,Ariel Hukporti,0,
