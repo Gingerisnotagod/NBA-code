@@ -4,16 +4,9 @@ ATL,Luguentz Dort,top60,
 ATL,Mouhamed Gueye,bench,
 ATL,Henri Veesaar,bench,
 ATL,Asa Newell,bench,
-<<<<<<< HEAD
-=======
-ATL,Jock Landale,bench,
->>>>>>> 10d327c014af8c59285703489eb11892813af2fe
 BKN,Nolan Traore,top120,
-BKN,Moe Wagner,bench,
 CHA,Kon Knueppel,top30,
 CHI,Caleb Wilson,top60,
-<<<<<<< HEAD
-CHI,Norman Powell,top60,
 CLE,Nae'Qwan Tomlin,bench,
 CLE,Norchad Omier,bench,
 DAL,Dereck Lively II,top120,
@@ -24,7 +17,6 @@ DET,Taurean Prince,bench,
 GSW,Jimmy Butler III,top30,
 GSW,Kristaps Porzingis,top60,
 GSW,Moses Moody,top120,
-GSW,Gary Payton II,bench,
 IND,Ben Sheppard,bench,
 IND,Quenton Jackson,bench,
 LAC,Bradley Beal,top60,
@@ -35,8 +27,6 @@ MEM,Richie Saunders,bench,
 MIL,Myles Turner,top60,
 MIN,Anthony Edwards,top15,
 MIN,Donte DiVincenzo,top120,
-NOP,Bennedict Mathurin,top60,
-NOP,Karlo Matkovic,bench,
 OKC,Jalen Williams,top30,
 OKC,Chet Holmgren,top30,
 OKC,Cason Wallace,top120,
@@ -51,92 +41,44 @@ POR,Shaedon Sharpe,top60,
 POR,Vit Krejci,bench,
 SAC,Zach LaVine,top30,
 SAC,Ben Simmons,bench,
-=======
-CLE,Nae'Qwan Tomlin,bench,
-DET,Cade Cunningham,top15,
-DET,Jalen Duren,top60,
-DET,Taurean Prince,bench,
-DET,Ebuka Okorie,bench,
-IND,Tyrese Haliburton,top30,
-IND,Johnny Furphy,bench,
-IND,Ben Sheppard,bench,
-NYK,Andre Drummond,bench,
-PHI,Ariel Hukporti,bench,
-TOR,Kawhi Leonard,top15,
-TOR,RJ Barrett,top60,
-WAS,Justin Champagnie,bench,
-WAS,Tristan Vukcevic,bench,
-WAS,Jamir Watkins,bench,
-WAS,Reece Beekman,bench,
-DAL,Kyrie Irving,top30,
-DAL,Dereck Lively II,top120,
-DAL,Tarik Biberovic,bench,
-DAL,Sergio de Larrea,bench,
-DAL,Tobi Lawal,bench,
-GSW,Stephen Curry,top5,
-GSW,Jimmy Butler III,top30,
-GSW,Kristaps Porzingis,top60,
-GSW,Moses Moody,top120,
-LAC,Jordan Miller,bench,
-MEM,Jerami Grant,top60,
-MEM,Cameron Boozer,top60,
-MEM,Scotty Pippen Jr.,top120,
-MEM,Gregory Jackson,bench,
-MEM,Richie Saunders,bench,
-MIN,Anthony Edwards,top15,
-MIN,LaMelo Ball,top30,
-MIN,Donte DiVincenzo,top120,
-OKC,Jalen Williams,top30,
-OKC,Chet Holmgren,top30,
-OKC,Cason Wallace,top120,
-OKC,Jaylin Williams,top120,
-OKC,Nikola Topic,bench,
-OKC,Thomas Sorber,bench,
-OKC,Otega Oweh,bench,
-PHX,Mark Williams,top120,
-POR,Damian Lillard,top30,
-POR,Shaedon Sharpe,top60,
-POR,Vit Krejci,bench,
-POR,Yang Hansen,bench,
-SAC,Ben Simmons,bench,
-SAC,Maxime Raynaud,bench,
->>>>>>> 10d327c014af8c59285703489eb11892813af2fe
-SAS,Tobias Harris,top120,
 SAS,Jayden Quaintance,bench,
 TOR,Kawhi Leonard,top15,
 TOR,Trayce Jackson-Davis,bench,
 UTA,Lauri Markkanen,top30,
 UTA,Jaren Jackson Jr.,top60,
-<<<<<<< HEAD
 UTA,Josh Green,top120,
 WAS,Justin Champagnie,bench,
 WAS,Jamir Watkins,bench,
 WAS,Tristan Vukcevic,bench,
-MEM,Ty Jerome,top60,2026-12-08
-MEM,Jerami Grant,top60,2026-12-08
-SAS,Luke Kornet,top120,2026-12-08
-MEM,Cedric Coward,30,2026-12-08
-MEM,Scotty Pippen Jr.,15,2026-12-08
+LAL,Luka Doncic,75,2026-12-10
 MIA,Giannis Antetokounmpo,75,2026-12-10
 DET,Cade Cunningham,75,2026-12-10
 CLE,Evan Mobley,48,2026-12-10
 POR,Damian Lillard,48,2026-12-10
 MIN,LaMelo Ball,48,2026-12-10
 DEN,Jamal Murray,48,2026-12-10
-PHI,Jaylen Brown,48,2026-12-10
-NYK,OG Anunoby,48,2026-12-10
-CHI,Josh Giddey,48,2026-12-10
-TOR,RJ Barrett,30,2026-12-10
+PHI,Jaylen Brown,30,2026-12-10
+CHI,Norman Powell,30,2026-12-10
 DET,Jalen Duren,30,2026-12-10
 POR,Jrue Holiday,30,2026-12-10
 MIN,Jaden McDaniels,30,2026-12-10
 PHX,Dejounte Murray,30,2026-12-10
+TOR,RJ Barrett,30,2026-12-10
+MEM,Ty Jerome,30,2026-12-10
+MEM,Jerami Grant,30,2026-12-10
+NOP,Bennedict Mathurin,30,2026-12-10
+NYK,OG Anunoby,15,2026-12-10
+LAL,Austin Reaves,15,2026-12-10
 MIA,Klay Thompson,15,2026-12-10
 NYK,Jordan Clarkson,15,2026-12-10
 DAL,Caleb Martin,15,2026-12-10
 OKC,Jaylin Williams,15,2026-12-10
 WAS,Deandre Ayton,15,2026-12-10
+CHI,Josh Giddey,5,2026-12-10
+LAL,Adou Thiero,5,2026-12-10
 PHI,Dean Wade,5,2026-12-10
+BKN,Moe Wagner,5,2026-12-10
+GSW,Gary Payton II,5,2026-12-10
 MIN,Jaylen Clark,5,2026-12-10
 DET,Javonte Green,5,2026-12-10
 DET,Paul Reed,5,2026-12-10
@@ -145,59 +87,11 @@ CLE,Meleek Thomas,5,2026-12-10
 IND,Johnny Furphy,5,2026-12-10
 LAC,Yanic Konan Niederhauser,5,2026-12-10
 NOP,Julian Reese,5,2026-12-10
+NOP,Karlo Matkovic,5,2026-12-10
 NYK,Dalton Knecht,5,2026-12-10
 POR,Yang Hansen,5,2026-12-10
 UTA,Svi Mykhailiuk,5,2026-12-10
-=======
-CLE,Evan Mobley,top30,2026-11-29
-ORL,Paolo Banchero,top30,2026-11-29
-LAC,Bradley Beal,top60,2026-11-29
-MEM,Zach Edey,top60,2026-11-29
-NOP,Dejounte Murray,top60,2026-11-29
-BOS,Mitchell Robinson,top120,2026-11-29
-ORL,Jonathan Isaac,bench,2026-11-29
-ORL,Noah Penda,bench,2026-11-29
-ORL,Izaiyah Nelson,bench,2026-11-29
-POR,Chris Youngblood,bench,2026-11-29
-MIN,Jaylen Clark,bench,2026-11-29
-POR,Ja Morant,48,2026-11-29
-NYK,OG Anunoby,48,2026-11-29
-SAC,Zach LaVine,48,2026-11-29
-MIN,Rudy Gobert,30,2026-11-29
-NYK,Josh Hart,30,2026-11-29
-TOR,Immanuel Quickley,30,2026-11-29
-SAS,Keldon Johnson,30,2026-11-29
-NOP,Bennedict Mathurin,30,2026-11-29
-ORL,Anthony Black,30,2026-11-29
-DET,Duncan Robinson,30,2026-11-29
-MEM,Isaiah Stewart,15,2026-11-29
-NYK,Miles McBride,15,2026-11-29
-TOR,Collin Murray-Boyles,15,2026-11-29
-TOR,Ja'Kobe Walter,15,2026-11-29
-NYK,Jordan Clarkson,5,2026-11-29
-NOP,Julian Reese,5,2026-11-29
-ORL,Kevin Porter,5,2026-11-29
-LAC,Yanic Konan Niederhauser,5,2026-11-29
-GSW,Gui Santos,5,2026-11-29
-UTA,Mo Bamba,5,2026-11-29
-UTA,Svi Mykhailiuk,5,2026-11-29
-PHI,LeBron James,75,2026-11-30
-PHI,Joel Embiid,75,2026-11-30
-PHI,Jaylen Brown,48,2026-11-30
-WAS,Anthony Davis,48,2026-11-30
-MIL,Tyler Herro,48,2026-11-30
-MIL,Myles Turner,30,2026-11-30
-CHI,Josh Giddey,30,2026-11-30
-CHI,Norman Powell,30,2026-11-30
-MIL,Kyle Kuzma,15,2026-11-30
-MIL,Jaime Jaquez Jr.,15,2026-11-30
-MIL,Kasparas Jakucionis,15,2026-11-30
-DAL,Caleb Martin,15,2026-11-30
-HOU,Steven Adams,15,2026-11-30
-PHI,Dominick Barlow,5,2026-11-30
-PHI,Dean Wade,5,2026-11-30
-CHA,Moussa Diabate,5,2026-11-30
-CHA,Michael Ajayi,5,2026-11-30
-IND,Quenton Jackson,5,2026-11-30
-OKC,Aday Mara,5,2026-11-30
->>>>>>> 10d327c014af8c59285703489eb11892813af2fe
+SAS,Keldon Johnson,30,2026-12-11
+SAS,Dylan Harper,30,2026-12-11
+SAS,Tobias Harris,15,2026-12-11
+SAS,Luke Kornet,15,2026-12-11
