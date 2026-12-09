@@ -1,0 +1,30 @@
+===== Wed 12/09/2026 15:50:34.65 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-10
+sqlite through 2023-06-12, +4,304 games from balldontlie
+history: 69,946 games through 2026-12-08
+Traceback (most recent call last):
+  File "C:\Users\lutzp\NBA code\main.py", line 167, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\lutzp\NBA code\main.py", line 101, in main
+    inj = injuries_mod.load(args.injuries, known_teams=current_names)
+  File "C:\Users\lutzp\NBA code\injuries.py", line 73, in load
+    df["penalty"] = df.penalty.map(_parse_penalty)
+                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\series.py", line 4675, in map
+    new_values = self._map_values(func, na_action=na_action)
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\base.py", line 1020, in _map_values
+    return arr.map(mapper, na_action=na_action)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\arrays\base.py", line 2745, in map
+    return map_array(self, mapper, na_action=na_action)
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\algorithms.py", line 1715, in map_array
+    return lib.map_infer(values, mapper)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3071, in pandas._libs.lib.map_infer
+  File "C:\Users\lutzp\NBA code\injuries.py", line 106, in _parse_penalty
+    raise ValueError(
+        f"injuries.csv: bad penalty '{value}'. Use a number or one of {sorted(TIERS)}"
+    ) from None
+ValueError: injuries.csv: bad penalty ''. Use a number or one of ['all-star', 'allstar', 'bench', 'mvp', 'starter', 'top120', 'top15', 'top30', 'top5', 'top60']
