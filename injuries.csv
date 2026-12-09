@@ -2,15 +2,27 @@
 # penalty: top5=150 top15=125 top30=95 top60=60 top120=30 bench=10, or any number
 # date: blank = every game until removed; YYYY-MM-DD = that game only
 team,player,penalty,date
-Trail Blazers,Damian Lillard,0,
-Trail Blazers,Shaedon Sharpe,0,
-Warriors,Jimmy Butler III,0,
-Warriors,Kristaps Porzingis,0,
-Warriors,Moses Moody,0,
-Timberwolves,Donte DiVincenzo,0,
-Suns,Mark Williams,0,
-Kings,Ben Simmons,0,
-Pacers,Johnny Furphy,0,
-Wizards,Jamir Watkins,0,
-Wizards,Tristan Vukcevic,0,
+Hawks,Henri Veesaar,0,
 76ers,Ariel Hukporti,0,
+Kings,Ben Simmons,0,
+Trail Blazers,Shaedon Sharpe,0,
+Thunder,Jalen Williams,0,
+Thunder,Cason Wallace,0,
+Thunder,Chet Holmgren,0,
+Warriors,Jimmy Butler III,0,
+Warriors,Moses Moody,0,
+Warriors,Kristaps Porzingis,0,
+Clippers,Bradley Beal,0,
+Clippers,Jordan Miller,0,
+Suns,Mark Williams,0,
+Wizards,Jamir Watkins,0,
+Wizards,Justin Champagnie,0,
+Pacers,Ben Sheppard,0,
+Timberwolves,Anthony Edwards,0,
+Raptors,Kawhi Leonard,0,
+Jazz,Jaren Jackson Jr.,0,
+Cavaliers,Norchad Omier,0,
+Bulls,Norman Powell,0,2026-12-10
+Bulls,Josh Giddey,10,2026-12-10
+Knicks,Dalton Knecht,0,2026-12-10
+Pelicans,Julian Reese,0,2026-12-10
