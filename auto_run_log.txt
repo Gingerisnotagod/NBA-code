@@ -124,3 +124,33 @@ no games in window; showing next slate (2026-12-10)
 2026-12-10 10:30 PM           LA Clippers        Houston Rockets          0.265        Houston Rockets       0.735                                                                                                                                                                                                   Yanic Konan Niederhauser [O] (-10)
 
 logged 13 picks to picks_log.csv (grade later with --score)
+[main b22979a] Auto picks Wed 12/09/2026
+ 3 files changed, 60 insertions(+), 20 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   aa763ab..b22979a  main -> main
+===== Thu 12/10/2026 11:00:01.90 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-10
+sqlite through 2023-06-12, +4,304 games from balldontlie
+history: 69,946 games through 2026-12-08
+injury adjustments loaded: 24 player(s)
+automatic injuries: 71 player(s) from ESPN, plus 24 from injuries.csv
+
+13 upcoming games, by tip-off time (ET)
+
+ game_date     time             home_team              away_team  home_win_prob                   pick  confidence                                                                                                                                                                                                                   out
+2026-12-10  7:00 PM         Orlando Magic          Chicago Bulls          0.689          Orlando Magic       0.689                                                                         Izaiyah Nelson [O] (-10), Noah Penda [O] (-10), Jonathan Isaac [O] (-30), Paolo Banchero [O] (-95); Josh Giddey (-10), Caleb Wilson [O] (-30)
+2026-12-10  7:00 PM     Charlotte Hornets        New York Knicks          0.354        New York Knicks       0.646                                                                                                                                             Kon Knueppel [O] (-60); Jordan Clarkson [O] (-30), OG Anunoby [DTD] (-30)
+2026-12-10  7:00 PM    Philadelphia 76ers        Detroit Pistons          0.604     Philadelphia 76ers       0.604                         Dean Wade [O] (-30), Adem Bona [DTD] (-5), Jaylen Brown [O] (-125); Jalen Duren [O] (-60), Javonte Green [O] (-10), Paul Reed [O] (-10), Cade Cunningham [O] (-125), Taurean Prince [O] (-10)
+2026-12-10  7:00 PM    Washington Wizards         Indiana Pacers          0.455         Indiana Pacers       0.545                                                                                                                                         Tristan Vukcevic [O] (-10), Felix Okpara [S] (-10); Quenton Jackson [O] (-10)
+2026-12-10  7:30 PM            Miami Heat    Cleveland Cavaliers          0.739             Miami Heat       0.739                                                 Klay Thompson [DTD] (-15), Giannis Antetokounmpo [DTD] (-75); Craig Porter Jr. [O] (-10), Meleek Thomas [DTD] (-5), Evan Mobley [O] (-125), Nae'Qwan Tomlin [O] (-10)
+2026-12-10  7:30 PM         Brooklyn Nets   New Orleans Pelicans          0.627          Brooklyn Nets       0.627                                                                                 Moritz Wagner [O] (-10), Nolan Traore [O] (-10); DeAndre Jordan [DTD] (-5), Karlo Matkovic [DTD] (-5), Bennedict Mathurin [DTD] (-15)
+2026-12-10  8:00 PM       Milwaukee Bucks        Toronto Raptors          0.357        Toronto Raptors       0.643                                                                                                                                          Myles Turner [O] (-60); RJ Barrett [O] (-30), Trayce Jackson-Davis [O] (-10)
+2026-12-10  8:00 PM      Dallas Mavericks Portland Trail Blazers          0.543       Dallas Mavericks       0.543 Walter Clayton Jr. [DTD] (-5), P.J. Washington [DTD] (-15), Dereck Lively II [O] (-30), Tarik Biberovic [O] (-10), Sergio de Larrea [O] (-10); Jrue Holiday [O] (-60), Damian Lillard [O] (-60), Vit Krejci [O] (-30)
+2026-12-10  9:00 PM          Phoenix Suns  Oklahoma City Thunder          0.545           Phoenix Suns       0.545                                                                                                                                                                    Jaylin Williams [O] (-10), Thomas Sorber [O] (-10)
+2026-12-10 10:00 PM    Los Angeles Lakers              Utah Jazz          0.820     Los Angeles Lakers       0.820                                                                                             Adou Thiero [DTD] (-5), Luka Doncic [O] (-150); Lauri Markkanen [O] (-60), Svi Mykhailiuk [O] (-10), Josh Green [O] (-10)
+2026-12-10 10:00 PM      Sacramento Kings Minnesota Timberwolves          0.194 Minnesota Timberwolves       0.806                                                          Zach LaVine [O] (-60); Joan Beringer [DTD] (-5), Terrence Shannon Jr. [DTD] (-15), Jaylen Clark [O] (-10), LaMelo Ball [O] (-60), Donte DiVincenzo [O] (-30)
+2026-12-10 10:00 PM Golden State Warriors         Denver Nuggets          0.515  Golden State Warriors       0.515                                                                                                                                                                   Gary Payton II [DTD] (-15); Spencer Jones [O] (-10)
+2026-12-10 10:30 PM           LA Clippers        Houston Rockets          0.265        Houston Rockets       0.735                                                                                                                                                                                    Yanic Konan Niederhauser [O] (-10)
+
+logged 13 picks to picks_log.csv (grade later with --score)
