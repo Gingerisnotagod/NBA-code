@@ -184,3 +184,21 @@ automatic injuries: 73 player(s) from ESPN, plus 24 from injuries.csv
 2026-12-10 10:30 PM           LA Clippers        Houston Rockets          0.265        Houston Rockets       0.735                                                                                                                                                                                    Yanic Konan Niederhauser [O] (-10)
 
 logged 13 picks to picks_log.csv (grade later with --score)
+[main 5fe5955] Auto picks Thu 12/10/2026
+ 2 files changed, 43 insertions(+), 13 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   de98911..5fe5955  main -> main
+===== Fri 12/11/2026 17:10:49.75 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-11
+sqlite through 2023-06-12, +4,317 games from balldontlie
+history: 69,959 games through 2026-12-10
+injury adjustments loaded: 24 player(s)
+automatic injuries: 69 player(s) from ESPN, plus 24 from injuries.csv
+
+1 upcoming games, by tip-off time (ET)
+
+ game_date    time      home_team         away_team  home_win_prob           pick  confidence                                                                                                                                                            out
+2026-12-11 8:00 PM Boston Celtics San Antonio Spurs          0.729 Boston Celtics       0.729 Dylan Harper [DTD] (-15), Victor Wembanyama [DTD] (-75), Luke Kornet [O] (-10), Tobias Harris [O] (-30), Keldon Johnson [O] (-30), Jayden Quaintance [O] (-10)
+
+logged 1 picks to picks_log.csv (grade later with --score)
