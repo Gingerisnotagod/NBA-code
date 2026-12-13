@@ -346,3 +346,30 @@ Traceback (most recent call last):
   File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1324, in do_open
     raise URLError(err)
 urllib.error.URLError: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+[main 084a8bb] Auto picks Sun 12/13/2026
+ 1 file changed, 94 insertions(+)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   6ac730d..084a8bb  main -> main
+===== Sun 12/13/2026 17:00:01.64 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-13
+sqlite through 2023-06-12, +4,326 games from balldontlie
+history: 69,968 games through 2026-12-12
+injury adjustments loaded: 24 player(s)
+automatic injuries: 73 player(s) from ESPN, plus 24 from injuries.csv
+
+note: balldontlie lists these as in progress; picks use pregame info only:
+  2026-12-13  Boston Celtics @ Brooklyn Nets
+  2026-12-13  Toronto Raptors @ Oklahoma City Thunder
+
+6 upcoming games, by tip-off time (ET)
+
+ game_date    time             home_team            away_team  home_win_prob                  pick  confidence                                                                                                                                                                                                         out
+2026-12-13 3:00 PM         Brooklyn Nets       Boston Celtics          0.323        Boston Celtics       0.677                                                         Grant Nelson [O] (-10), Moritz Wagner [O] (-10), Nolan Traore [O] (-10); Neemias Queta [O] (-30), Paul George [O] (-60), Payton Pritchard [O] (-60)
+2026-12-13 3:30 PM Oklahoma City Thunder      Toronto Raptors          0.691 Oklahoma City Thunder       0.691                                                                                       Isaiah Hartenstein [O] (-30), Thomas Sorber [O] (-10); Collin Murray-Boyles [O] (-30), Trayce Jackson-Davis [O] (-10)
+2026-12-13 5:00 PM        Indiana Pacers      Detroit Pistons          0.419       Detroit Pistons       0.581 Tyrese Haliburton [O] (-125), Johnny Furphy [O] (-10), Quenton Jackson [O] (-10); Paul Reed [O] (-10), Javonte Green [O] (-10), Jalen Duren [O] (-60), Cade Cunningham [O] (-125), Taurean Prince [O] (-10)
+2026-12-13 6:00 PM         Chicago Bulls      Houston Rockets          0.217       Houston Rockets       0.783                                                                                                                                                            Leonard Miller [O] (-10), Caleb Wilson [O] (-30)
+2026-12-13 7:00 PM     San Antonio Spurs          LA Clippers          0.742     San Antonio Spurs       0.742         De'Aaron Fox [O] (-95), Dylan Harper [DTD] (-15), Victor Wembanyama [DTD] (-75), Tobias Harris [O] (-30), Keldon Johnson [O] (-30), Jayden Quaintance [O] (-10); Yanic Konan Niederhauser [O] (-10)
+2026-12-13 9:00 PM      Sacramento Kings New Orleans Pelicans          0.525      Sacramento Kings       0.525                                                                                                                             Keegan Murray [O] (-30); Karlo Matkovic [O] (-10), Bennedict Mathurin [O] (-30)
+
+logged 6 picks to picks_log.csv (grade later with --score)
