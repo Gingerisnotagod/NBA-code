@@ -252,3 +252,97 @@ automatic injuries: 75 player(s) from ESPN, plus 24 from injuries.csv
 2026-12-12 10:00 PM Portland Trail Blazers          Atlanta Hawks          0.518 Portland Trail Blazers       0.518    Jrue Holiday [O] (-60), Damian Lillard [O] (-60), Vit Krejci [O] (-30); Mouhamed Gueye [O] (-10), Luguentz Dort [O] (-30), Asa Newell [O] (-10), CJ McCollum [O] (-30)
 
 logged 8 picks to picks_log.csv (grade later with --score)
+[main 6ac730d] Auto picks Sat 12/12/2026
+ 2 files changed, 33 insertions(+), 8 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   144cb9a..6ac730d  main -> main
+===== Sun 12/13/2026 14:37:30.12 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-12
+Traceback (most recent call last):
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1367, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1413, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1362, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1122, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1066, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1508, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\lutzp\NBA code\main.py", line 172, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\lutzp\NBA code\main.py", line 82, in main
+    games = data.load(args.source, db=args.db, csv=args.csv, seasons=args.seasons)
+  File "C:\Users\lutzp\NBA code\data.py", line 154, in load
+    return from_sqlite_plus_bdl(db, *seasons)
+  File "C:\Users\lutzp\NBA code\data.py", line 65, in from_sqlite_plus_bdl
+    new = from_balldontlie(start_season, end_season)
+  File "C:\Users\lutzp\NBA code\data.py", line 50, in from_balldontlie
+    raw = bdl.games(range(start_season, end_season))
+  File "C:\Users\lutzp\NBA code\bdl.py", line 157, in games
+    frames = [season_games(s, refresh=refresh) for s in seasons]
+              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\NBA code\bdl.py", line 142, in season_games
+    fresh = _flatten(_paginate("games", params))
+                     ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\NBA code\bdl.py", line 83, in _paginate
+    payload = _get(path, params)
+  File "C:\Users\lutzp\NBA code\bdl.py", line 65, in _get
+    with urllib.request.urlopen(req, timeout=30) as resp:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lutzp\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
