@@ -429,3 +429,22 @@ automatic injuries: 81 player(s) from ESPN, plus 24 from injuries.csv
 2026-12-14 10:00 PM Los Angeles Lakers   New Orleans Pelicans          0.827     Los Angeles Lakers       0.827                                                                                                                                 Bronny James [O] (-10), Luka Doncic [O] (-150); Bennedict Mathurin [O] (-30), Karlo Matkovic [O] (-10)
 
 logged 11 picks to picks_log.csv (grade later with --score)
+[main 79ca01c] Auto picks Mon 12/14/2026
+ 2 files changed, 39 insertions(+), 11 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   96af075..79ca01c  main -> main
+===== Tue 12/15/2026 13:01:07.70 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-15
+sqlite through 2023-06-12, +4,343 games from balldontlie
+history: 69,985 games through 2026-12-14
+injury adjustments loaded: 24 player(s)
+automatic injuries: 80 player(s) from ESPN, plus 24 from injuries.csv
+
+2 upcoming games, by tip-off time (ET)
+
+ game_date     time              home_team         away_team  home_win_prob              pick  confidence                                                                                                                                                                                  out
+2026-12-15  8:00 PM    Cleveland Cavaliers San Antonio Spurs          0.357 San Antonio Spurs       0.643 Evan Mobley [DTD] (-62.5), Nae'Qwan Tomlin [O] (-10); Dylan Harper [DTD] (-15), Luke Kornet [O] (-10), Jayden Quaintance [O] (-10), De'Aaron Fox [O] (-95), Keldon Johnson [O] (-30)
+2026-12-15 11:00 PM Portland Trail Blazers    Denver Nuggets          0.457    Denver Nuggets       0.543                                   Yang Hansen [O] (-10), Jrue Holiday [O] (-60), Damian Lillard [O] (-60), Toumani Camara [DTD] (-15), Vit Krejci [O] (-30); Spencer Jones [O] (-10)
+
+logged 2 picks to picks_log.csv (grade later with --score)
