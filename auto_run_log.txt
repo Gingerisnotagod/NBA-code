@@ -497,3 +497,33 @@ automatic injuries: 83 player(s) from ESPN, plus 24 from injuries.csv
 2026-12-16 9:30 PM Minnesota Timberwolves    Los Angeles Lakers          0.688 Minnesota Timberwolves       0.688                                                                               Terrence Shannon Jr. [DTD] (-15), Jaylen Clark [O] (-10), Joan Beringer [DTD] (-5), Donte DiVincenzo [O] (-30); Bronny James [O] (-10), Luka Doncic [DTD] (-75)
 
 logged 13 picks to picks_log.csv (grade later with --score)
+[main ef18651] Auto picks Wed 12/16/2026
+ 2 files changed, 44 insertions(+), 1 deletion(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   fcd7e71..ef18651  main -> main
+===== Wed 12/16/2026 17:00:01.78 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-16
+sqlite through 2023-06-12, +4,345 games from balldontlie
+history: 69,987 games through 2026-12-15
+injury adjustments loaded: 24 player(s)
+automatic injuries: 82 player(s) from ESPN, plus 24 from injuries.csv
+
+13 upcoming games, by tip-off time (ET)
+
+ game_date    time              home_team             away_team  home_win_prob                   pick  confidence                                                                                                                                                                                                                                                                                 out
+2026-12-16 7:00 PM         Boston Celtics    Washington Wizards          0.893         Boston Celtics       0.893                                                                                                                                                                                                                                 Derrick White [O] (-95); Tristan Vukcevic [O] (-10)
+2026-12-16 7:00 PM         Indiana Pacers Golden State Warriors          0.632         Indiana Pacers       0.632                                                                                                                                           Johnny Furphy [O] (-10), Tyrese Haliburton [DTD] (-62.5), Quenton Jackson [O] (-10); Stephen Curry [O] (-125), Draymond Green [DTD] (-15)
+2026-12-16 7:00 PM        Detroit Pistons          Phoenix Suns          0.603        Detroit Pistons       0.603                                                           Isaiah Joe [DTD] (-15), Paul Reed [O] (-10), Javonte Green [O] (-10), Jalen Duren [O] (-60), Cade Cunningham [O] (-125), Taurean Prince [O] (-10); Luke Kennard [O] (-30), Koa Peat [O] (-10), Collin Gillespie [O] (-30)
+2026-12-16 7:00 PM      Charlotte Hornets           LA Clippers          0.590      Charlotte Hornets       0.590                                                                                                                                                                                                                          Kon Knueppel [O] (-60); Yanic Konan Niederhauser [O] (-10)
+2026-12-16 7:00 PM          Orlando Magic   Cleveland Cavaliers          0.560          Orlando Magic       0.560                                                                                                                               Noah Penda [O] (-10), Jonathan Isaac [O] (-30), Paolo Banchero [O] (-95), Franz Wagner [O] (-95), Izaiyah Nelson [O] (-10); Nae'Qwan Tomlin [O] (-10)
+2026-12-16 7:30 PM        Toronto Raptors     San Antonio Spurs          0.661        Toronto Raptors       0.661 Jamison Battle [DTD] (-5), Collin Murray-Boyles [DTD] (-15), Trayce Jackson-Davis [O] (-10); Luke Kornet [O] (-10), Tobias Harris [O] (-30), Dylan Harper [DTD] (-15), Victor Wembanyama [DTD] (-75), Jayden Quaintance [O] (-10), De'Aaron Fox [O] (-95), Keldon Johnson [O] (-30)
+2026-12-16 7:30 PM          Brooklyn Nets      Dallas Mavericks          0.518          Brooklyn Nets       0.518                                                                                                Moritz Wagner [O] (-10), Nolan Traore [O] (-10); Jett Howard [O] (-10), Sergio de Larrea [O] (-10), P.J. Washington [O] (-30), Dereck Lively II [O] (-30), Tarik Biberovic [O] (-10)
+2026-12-16 8:00 PM  Oklahoma City Thunder      Sacramento Kings          0.889  Oklahoma City Thunder       0.889                                                                                                                                                                                                                             Isaiah Hartenstein [DTD] (-15), Thomas Sorber [O] (-10)
+2026-12-16 8:00 PM   New Orleans Pelicans       New York Knicks          0.308        New York Knicks       0.692                                                                                                                        AJ Johnson [DTD] (-5), Karlo Matkovic [O] (-10), Bennedict Mathurin [O] (-30); Mohamed Diawara [O] (-10), Jordan Clarkson [O] (-30), Miles McBride [O] (-30)
+2026-12-16 8:00 PM          Chicago Bulls             Utah Jazz          0.679          Chicago Bulls       0.679                                                                                                                                                                                                             Caleb Wilson [O] (-30); Darryn Peterson [O] (-30), Josh Green [O] (-10)
+2026-12-16 8:00 PM      Memphis Grizzlies            Miami Heat          0.456             Miami Heat       0.544                                                                                                                                   Karim Lopez [O] (-10), Lawson Lovering [DTD] (-5), Ty Jerome [O] (-30), Cameron Boozer [O] (-30), GG Jackson [O] (-10), Richie Saunders [O] (-10)
+2026-12-16 8:30 PM        Houston Rockets       Milwaukee Bucks          0.940        Houston Rockets       0.940                                                                                                                       Alperen Sengun [DTD] (-47.5); Nate Ament [O] (-10), Kyle Kuzma [DTD] (-15), Kasparas Jakucionis [O] (-30), Jaime Jaquez Jr. [O] (-30), Myles Turner [O] (-60)
+2026-12-16 9:30 PM Minnesota Timberwolves    Los Angeles Lakers          0.661 Minnesota Timberwolves       0.661                                                                                               Terrence Shannon Jr. [O] (-30), Bones Hyland [DTD] (-5), Joan Beringer [O] (-10), Jaylen Clark [O] (-10), Donte DiVincenzo [O] (-30); Bronny James [O] (-10), Luka Doncic [DTD] (-75)
+
+logged 13 picks to picks_log.csv (grade later with --score)
