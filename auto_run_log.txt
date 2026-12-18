@@ -527,3 +527,27 @@ automatic injuries: 82 player(s) from ESPN, plus 24 from injuries.csv
 2026-12-16 9:30 PM Minnesota Timberwolves    Los Angeles Lakers          0.661 Minnesota Timberwolves       0.661                                                                                               Terrence Shannon Jr. [O] (-30), Bones Hyland [DTD] (-5), Joan Beringer [O] (-10), Jaylen Clark [O] (-10), Donte DiVincenzo [O] (-30); Bronny James [O] (-10), Luka Doncic [DTD] (-75)
 
 logged 13 picks to picks_log.csv (grade later with --score)
+[main fb9c62f] Auto picks Wed 12/16/2026
+ 2 files changed, 43 insertions(+), 13 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   ef18651..fb9c62f  main -> main
+===== Thu 12/17/2026 19:38:43.83 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-17
+sqlite through 2023-06-12, +4,358 games from balldontlie
+history: 70,000 games through 2026-12-16
+injury adjustments loaded: 24 player(s)
+automatic injuries: 91 player(s) from ESPN, plus 24 from injuries.csv
+
+note: balldontlie lists these as in progress; picks use pregame info only:
+  2026-12-17  Portland Trail Blazers @ Indiana Pacers
+  2026-12-17  Dallas Mavericks @ Philadelphia 76ers
+
+3 upcoming games, by tip-off time (ET)
+
+ game_date    time          home_team              away_team  home_win_prob               pick  confidence                                                                                                                                                                                                        out
+2026-12-17 7:00 PM Philadelphia 76ers       Dallas Mavericks          0.810 Philadelphia 76ers       0.810 Jabari Walker [O] (-10); Tobi Lawal [O] (-10), Sergio de Larrea [O] (-10), Jett Howard [O] (-10), Kyrie Irving [O] (-60), P.J. Washington [O] (-30), Dereck Lively II [O] (-30), Tarik Biberovic [O] (-10)
+2026-12-17 7:00 PM     Indiana Pacers Portland Trail Blazers          0.521     Indiana Pacers       0.521                            Johnny Furphy [O] (-10), Tyrese Haliburton [O] (-125), Quenton Jackson [O] (-10); Jrue Holiday [O] (-60), Yang Hansen [O] (-10), Damian Lillard [O] (-60), Vit Krejci [O] (-30)
+2026-12-17 9:00 PM     Denver Nuggets          Atlanta Hawks          0.591     Denver Nuggets       0.591         Rui Hachimura [O] (-30), Derrick Jones Jr. [O] (-30), Kris Dunn [O] (-30), Spencer Jones [O] (-10); Mouhamed Gueye [O] (-10), CJ McCollum [O] (-30), Jalen Johnson [O] (-60), Asa Newell [O] (-10)
+
+logged 3 picks to picks_log.csv (grade later with --score)
