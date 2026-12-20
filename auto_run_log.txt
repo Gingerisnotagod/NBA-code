@@ -612,3 +612,26 @@ automatic injuries: 94 player(s) from ESPN, plus 24 from injuries.csv
 2026-12-18 8:00 PM      Memphis Grizzlies       Houston Rockets          0.388        Houston Rockets       0.612                                     Quinten Post [DTD] (-5), Karim Lopez [O] (-10), Lawson Lovering [DTD] (-5), Ty Jerome [O] (-30), Cameron Boozer [O] (-30), GG Jackson [O] (-10), Richie Saunders [O] (-10); Steven Adams [DTD] (-15)
 
 logged 12 picks to picks_log.csv (grade later with --score)
+[main 58c919e] Auto picks Fri 12/18/2026
+ 2 files changed, 40 insertions(+), 12 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   721fb7c..58c919e  main -> main
+===== Sat 12/19/2026 22:04:53.14 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-19
+sqlite through 2023-06-12, +4,375 games from balldontlie
+history: 70,017 games through 2026-12-19
+injury adjustments loaded: 24 player(s)
+automatic injuries: 99 player(s) from ESPN, plus 24 from injuries.csv
+
+note: balldontlie lists these as in progress; picks use pregame info only:
+  2026-12-19  Chicago Bulls @ Dallas Mavericks
+  2026-12-19  Los Angeles Lakers @ Denver Nuggets
+
+2 upcoming games, by tip-off time (ET)
+
+ game_date    time        home_team          away_team  home_win_prob             pick  confidence                                                                                                                                                                                                                                out
+2026-12-19 8:00 PM Dallas Mavericks      Chicago Bulls          0.662 Dallas Mavericks       0.662 Sergio de Larrea [O] (-10), Tarik Biberovic [O] (-10), Jett Howard [O] (-10), Kyrie Irving [O] (-60), P.J. Washington [O] (-30), Dereck Lively II [O] (-30); Noa Essengue [O] (-10), Jalen Smith [O] (-10), Caleb Wilson [O] (-30)
+2026-12-19 9:00 PM   Denver Nuggets Los Angeles Lakers          0.719   Denver Nuggets       0.719                                                                                                        Trevon Brazile [O] (-10); Matisse Thybulle [O] (-10), Adou Thiero [O] (-10), Bronny James [O] (-10), Luka Doncic [O] (-150)
+
+logged 2 picks to picks_log.csv (grade later with --score)
