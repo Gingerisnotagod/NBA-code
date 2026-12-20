@@ -9,6 +9,7 @@ never re-downloaded; the in-progress season only re-pulls from its earliest
 unfinished game onward, so a nightly run is usually 1-2 requests.
 """
 
+import http.client
 import json
 import os
 import sys
@@ -73,6 +74,14 @@ def _get(path, params, retries=4):
                 time.sleep(backoff)
                 continue
             raise
+        except (urllib.error.URLError, ConnectionError, TimeoutError,
+                http.client.IncompleteRead, http.client.RemoteDisconnected) as exc:
+            # dropped connection / network blip: wait and try again
+            backoff = 10 * (attempt + 1)
+            print(f"  balldontlie connection problem ({exc.__class__.__name__}), "
+                  f"retrying in {backoff}s", file=sys.stderr)
+            time.sleep(backoff)
+            continue
     raise RuntimeError(f"balldontlie: gave up after {retries} tries: {url}")
 
 
