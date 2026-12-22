@@ -769,3 +769,23 @@ automatic injuries: 95 player(s) from ESPN, plus 24 from injuries.csv
 2026-12-22 10:30 PM Golden State Warriors Dallas Mavericks          0.598 Golden State Warriors       0.598 Stephen Curry [DTD] (-62.5), Gary Payton II [DTD] (-15), De'Anthony Melton [O] (-30), Al Horford [DTD] (-15), Draymond Green [DTD] (-15); Naji Marshall [DTD] (-15), Jett Howard [O] (-10), Sergio de Larrea [O] (-10), Tarik Biberovic [O] (-10), Kyrie Irving [O] (-60), Dereck Lively II [O] (-30), P.J. Washington [O] (-30)
 
 logged 3 picks to picks_log.csv (grade later with --score)
+[main 5490911] Auto picks Tue 12/22/2026
+ 2 files changed, 24 insertions(+), 1 deletion(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   423d37f..5490911  main -> main
+===== Tue 12/22/2026 17:02:25.03 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-22
+sqlite through 2023-06-12, +4,397 games from balldontlie
+history: 70,039 games through 2026-12-21
+injury adjustments loaded: 24 player(s)
+automatic injuries: 97 player(s) from ESPN, plus 24 from injuries.csv
+
+3 upcoming games, by tip-off time (ET)
+
+ game_date     time             home_team        away_team  home_win_prob                  pick  confidence                                                                                                                                                                                                                                                                                                                                                  out
+2026-12-22  7:00 PM    Washington Wizards  Toronto Raptors          0.512    Washington Wizards       0.512                                                                                                                                                                                                               Tre Johnson [DTD] (-5), Tristan Vukcevic [O] (-10); Trayce Jackson-Davis [O] (-10), Jakob Poeltl [DTD] (-15), Scottie Barnes [O] (-95)
+2026-12-22  8:00 PM Oklahoma City Thunder  Detroit Pistons          0.748 Oklahoma City Thunder       0.748                                                                                                                                           Alex Caruso [O] (-30), Jaylin Williams [DTD] (-5), Ajay Mitchell [O] (-30), Thomas Sorber [O] (-10); John Collins [DTD] (-15), Jalen Duren [O] (-60), Cade Cunningham [O] (-125), Taurean Prince [O] (-10)
+2026-12-22 10:30 PM Golden State Warriors Dallas Mavericks          0.479      Dallas Mavericks       0.521 Charles Bassey [DTD] (-5), Al Horford [O] (-30), Draymond Green [O] (-30), Stephen Curry [O] (-125), Gary Payton II [DTD] (-15), De'Anthony Melton [O] (-30); Tarik Biberovic [O] (-10), Naji Marshall [DTD] (-15), Jett Howard [O] (-10), Sergio de Larrea [O] (-10), Kyrie Irving [O] (-60), Dereck Lively II [O] (-30), P.J. Washington [O] (-30)
+
+logged 3 picks to picks_log.csv (grade later with --score)
