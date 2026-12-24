@@ -877,3 +877,27 @@ no games in window; showing next slate (2026-12-25)
 2026-12-25 10:30 PM  Golden State Warriors        Denver Nuggets          0.447         Denver Nuggets       0.553                                                                                                                                                         De'Anthony Melton [O] (-30); Trevon Brazile [O] (-10)
 
 logged 5 picks to picks_log.csv (grade later with --score)
+[main fe98ed1] Auto picks Thu 12/24/2026
+ 2 files changed, 32 insertions(+), 3 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   6aeec99..fe98ed1  main -> main
+===== Thu 12/24/2026 17:00:01.95 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-25
+sqlite through 2023-06-12, +4,415 games from balldontlie
+history: 70,057 games through 2026-12-23
+injury adjustments loaded: 24 player(s)
+automatic injuries: 90 player(s) from ESPN, plus 24 from injuries.csv
+
+no games in window; showing next slate (2026-12-25)
+
+5 upcoming games, by tip-off time (ET)
+
+ game_date     time              home_team             away_team  home_win_prob                   pick  confidence                                                                                                                                                                                                           out
+2026-12-25 12:00 PM        New York Knicks     San Antonio Spurs          0.477      San Antonio Spurs       0.523 Miles McBride [O] (-30), Landry Shamet [O] (-10), Jordan Clarkson [O] (-30), Mohamed Diawara [O] (-10); Maliq Brown [DTD] (-5), Jayden Quaintance [O] (-10), De'Aaron Fox [O] (-95), Keldon Johnson [O] (-30)
+2026-12-25  2:30 PM         Boston Celtics            Miami Heat          0.793         Boston Celtics       0.793                                                                                                                                                                                      Amari Williams [O] (-10)
+2026-12-25  5:00 PM     Los Angeles Lakers    Philadelphia 76ers          0.826     Los Angeles Lakers       0.826                                                                                                                                    Luka Doncic [DTD] (-75); LeBron James [DTD] (-47.5), Joel Embiid [O] (-95)
+2026-12-25  8:00 PM Minnesota Timberwolves Oklahoma City Thunder          0.722 Minnesota Timberwolves       0.722                                                 Terrence Shannon Jr. [DTD] (-15), Joan Beringer [O] (-10); Jaylin Williams [O] (-10), Alex Caruso [O] (-30), Ajay Mitchell [O] (-30), Thomas Sorber [O] (-10)
+2026-12-25 10:30 PM  Golden State Warriors        Denver Nuggets          0.447         Denver Nuggets       0.553                                                                                                                                                         De'Anthony Melton [O] (-30); Trevon Brazile [O] (-10)
+
+logged 5 picks to picks_log.csv (grade later with --score)
