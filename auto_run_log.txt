@@ -947,3 +947,28 @@ note: balldontlie lists these as in progress; picks use pregame info only:
 2026-12-25 10:30 PM  Golden State Warriors        Denver Nuggets          0.456         Denver Nuggets       0.544                              De'Anthony Melton [O] (-30), Draymond Green [O] (-30), Stephen Curry [DTD] (-62.5); Rui Hachimura [O] (-30), Spencer Jones [O] (-10), Trevon Brazile [O] (-10), DeMar DeRozan [O] (-60)
 
 logged 4 picks to picks_log.csv (grade later with --score)
+[main 1ccedcb] Auto picks Fri 12/25/2026
+ 2 files changed, 28 insertions(+), 4 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   cf410c4..1ccedcb  main -> main
+===== Sat 12/26/2026 11:00:01.92 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-26
+sqlite through 2023-06-12, +4,420 games from balldontlie
+history: 70,062 games through 2026-12-25
+injury adjustments loaded: 24 player(s)
+automatic injuries: 92 player(s) from ESPN, plus 24 from injuries.csv
+
+8 upcoming games, by tip-off time (ET)
+
+ game_date     time          home_team              away_team  home_win_prob                   pick  confidence                                                                                                                                                                                                                                                                                         out
+2026-12-26  1:00 PM Washington Wizards Portland Trail Blazers          0.358 Portland Trail Blazers       0.642                                                                                                                                                         Anthony Davis [DTD] (-62.5), Kyshawn George [DTD] (-15), Tristan Vukcevic [O] (-10); Damian Lillard [O] (-60), Vit Krejci [O] (-30)
+2026-12-26  3:30 PM      Atlanta Hawks      Charlotte Hornets          0.759          Atlanta Hawks       0.759                                                                  Aaron Wiggins [O] (-30), Mouhamed Gueye [O] (-10), CJ McCollum [O] (-30), Jalen Johnson [O] (-60), Asa Newell [O] (-10); Coby White [O] (-60), Moussa Diabate [O] (-30), Grayson Allen [DTD] (-15), Kon Knueppel [O] (-60)
+2026-12-26  5:00 PM          Utah Jazz         Indiana Pacers          0.482         Indiana Pacers       0.518                                                                                                                             Lauri Markkanen [DTD] (-30), Jusuf Nurkic [DTD] (-15), Josh Green [O] (-10), Darryn Peterson [O] (-30); Tyrese Haliburton [O] (-125), Quenton Jackson [O] (-10)
+2026-12-26  6:00 PM      Brooklyn Nets   New Orleans Pelicans          0.729          Brooklyn Nets       0.729                                                                                                                                                                                                              Nolan Traore [O] (-10); Karlo Matkovic [O] (-10), Bennedict Mathurin [O] (-30)
+2026-12-26  7:00 PM      Orlando Magic        Toronto Raptors          0.533          Orlando Magic       0.533 Jase Richardson [DTD] (-5), Franz Wagner [O] (-95), Paolo Banchero [O] (-95), Goga Bitadze [O] (-30), Noah Penda [O] (-10), Jonathan Isaac [O] (-30), Izaiyah Nelson [O] (-10); Jamison Battle [DTD] (-5), Jakob Poeltl [O] (-30), Trayce Jackson-Davis [O] (-10), Scottie Barnes [O] (-95)
+2026-12-26  8:00 PM      Chicago Bulls        Detroit Pistons          0.627          Chicago Bulls       0.627                                                                                                           Caleb Wilson [O] (-30), Patrick Williams [DTD] (-15), Jalen Smith [O] (-10), Noa Essengue [DTD] (-5); Jalen Duren [O] (-60), Cade Cunningham [O] (-125), Taurean Prince [O] (-10)
+2026-12-26  8:00 PM   Dallas Mavericks           Phoenix Suns          0.563       Dallas Mavericks       0.563                                  Tobi Lawal [DTD] (-5), Tarik Biberovic [O] (-10), Naji Marshall [DTD] (-15), Kyrie Irving [O] (-60), Jett Howard [O] (-10), Dereck Lively II [O] (-30), P.J. Washington [O] (-30); Collin Gillespie [O] (-30), Dillon Brooks [O] (-30), Koa Peat [O] (-10)
+2026-12-26 10:30 PM        LA Clippers      Memphis Grizzlies          0.327      Memphis Grizzlies       0.673                                                                                         Darius Garland [O] (-95), Isaiah Jackson [O] (-10); Quinten Post [O] (-10), Karim Lopez [O] (-10), Lawson Lovering [DTD] (-5), Ty Jerome [O] (-30), GG Jackson [O] (-10), Richie Saunders [O] (-10)
+
+logged 8 picks to picks_log.csv (grade later with --score)
