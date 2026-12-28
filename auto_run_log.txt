@@ -1060,3 +1060,24 @@ note: balldontlie lists these as in progress; picks use pregame info only:
 2026-12-27 9:00 PM           LA Clippers     Philadelphia 76ers          0.381     Philadelphia 76ers       0.619                                                                                                                                                                                            Baba Miller [DTD] (-5), Isaiah Jackson [O] (-10), Brandon Ingram [O] (-60), Darius Garland [O] (-95); LeBron James [O] (-95), Joel Embiid [O] (-95)
 
 logged 12 picks to picks_log.csv (grade later with --score)
+[main 947456c] Auto picks Sun 12/27/2026
+ 2 files changed, 44 insertions(+), 12 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   a5a7582..947456c  main -> main
+===== Mon 12/28/2026 14:00:23.35 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-28
+sqlite through 2023-06-12, +4,440 games from balldontlie
+history: 70,082 games through 2026-12-27
+injury adjustments loaded: 24 player(s)
+automatic injuries: 103 player(s) from ESPN, plus 24 from injuries.csv
+
+4 upcoming games, by tip-off time (ET)
+
+ game_date     time       home_team              away_team  home_win_prob            pick  confidence                                                                                                                                                                                                                                                                          out
+2026-12-28  7:30 PM Toronto Raptors   New Orleans Pelicans          0.660 Toronto Raptors       0.660                                                                                                                                                                  Nate Bittle [DTD] (-5), Jamison Battle [DTD] (-5), Trayce Jackson-Davis [O] (-10), Scottie Barnes [O] (-95)
+2026-12-28  8:00 PM  Boston Celtics    Cleveland Cavaliers          0.894  Boston Celtics       0.894                                                                                                                                                                                                                            Jaylon Tyson [O] (-30), Nae'Qwan Tomlin [O] (-10)
+2026-12-28  9:00 PM    Phoenix Suns  Golden State Warriors          0.854    Phoenix Suns       0.854                                                                                                                           Dillon Brooks [O] (-30), Koa Peat [O] (-10); Draymond Green [O] (-30), De'Anthony Melton [O] (-30), Al Horford [O] (-30), Stephen Curry [O] (-125)
+2026-12-28 10:30 PM  Denver Nuggets Minnesota Timberwolves          0.635  Denver Nuggets       0.635 Rui Hachimura [DTD] (-15), Spencer Jones [O] (-10), Trevon Brazile [O] (-10), DeMar DeRozan [O] (-60); Donte DiVincenzo [DTD] (-15), Bones Hyland [DTD] (-5), Jaylen Clark [DTD] (-5), Jonathan Kuminga [DTD] (-15), Terrence Shannon Jr. [O] (-30), Joan Beringer [O] (-10)
+
+logged 4 picks to picks_log.csv (grade later with --score)
