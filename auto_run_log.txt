@@ -1177,3 +1177,26 @@ automatic injuries: 99 player(s) from ESPN, plus 24 from injuries.csv
 2026-12-30 10:00 PM Golden State Warriors      Houston Rockets          0.354 Houston Rockets       0.646 Gary Payton II [DTD] (-15), Will Richard [DTD] (-5), De'Anthony Melton [O] (-30), Stephen Curry [O] (-125), Anthony Davis [O] (-125); Tari Eason [DTD] (-15), Fred VanVleet [O] (-30), Alperen Sengun [DTD] (-47.5), Kevin Durant [O] (-125), Julian Phillips [DTD] (-5)
 
 logged 6 picks to picks_log.csv (grade later with --score)
+[main 5c297f8] Auto picks Wed 12/30/2026
+ 2 files changed, 31 insertions(+), 2 deletions(-)
+To https://github.com/Gingerisnotagod/NBA-code.git
+   9cc1fdf..5c297f8  main -> main
+===== Wed 12/30/2026 17:12:20.97 ===== 
+Already up to date.
+  balldontlie: updating 2026-27 from 2026-12-30
+sqlite through 2023-06-12, +4,453 games from balldontlie
+history: 70,095 games through 2026-12-29
+injury adjustments loaded: 24 player(s)
+automatic injuries: 99 player(s) from ESPN, plus 24 from injuries.csv
+
+6 upcoming games, by tip-off time (ET)
+
+ game_date     time             home_team            away_team  home_win_prob            pick  confidence                                                                                                                                                                                                                                                                      out
+2026-12-30  7:00 PM       Detroit Pistons New Orleans Pelicans          0.758 Detroit Pistons       0.758                                                              Ugonna Onyenso [DTD] (-5), Tolu Smith [DTD] (-5), Jalen Duren [O] (-60), John Collins [O] (-30), Taurean Prince [O] (-10), Cade Cunningham [O] (-125); Saddiq Bey [O] (-30), Michael Porter Jr. [DTD] (-30)
+2026-12-30  7:30 PM       Toronto Raptors   Washington Wizards          0.723 Toronto Raptors       0.723                           Nate Bittle [DTD] (-5), Immanuel Quickley [DTD] (-15), Scottie Barnes [O] (-95), Trayce Jackson-Davis [O] (-10); Draymond Green [O] (-30), Will Riley [O] (-10), Kyshawn George [O] (-30), Felix Okpara [DTD] (-5), Tristan Vukcevic [O] (-10)
+2026-12-30  8:00 PM         Chicago Bulls       Boston Celtics          0.227  Boston Celtics       0.773                                                                                                                                                                          Zach Collins [DTD] (-5), Nic Claxton [DTD] (-15), Jalen Smith [O] (-10); Devin Carter [O] (-10)
+2026-12-30  9:00 PM          Phoenix Suns   Philadelphia 76ers          0.782    Phoenix Suns       0.782                                                                                                                                                                               Dillon Brooks [O] (-30), Koa Peat [O] (-10); Joel Embiid [O] (-95), LeBron James [O] (-95)
+2026-12-30  9:00 PM             Utah Jazz      New York Knicks          0.316 New York Knicks       0.684                                                                                            Jaxson Hayes [DTD] (-5), Jusuf Nurkic [O] (-30), Josh Green [O] (-10), Darryn Peterson [O] (-30); Miles McBride [O] (-30), Tyler Nickel [DTD] (-5), Mohamed Diawara [O] (-10)
+2026-12-30 10:00 PM Golden State Warriors      Houston Rockets          0.354 Houston Rockets       0.646 Gary Payton II [DTD] (-15), Will Richard [DTD] (-5), De'Anthony Melton [O] (-30), Stephen Curry [O] (-125), Anthony Davis [O] (-125); Tari Eason [DTD] (-15), Fred VanVleet [O] (-30), Alperen Sengun [DTD] (-47.5), Kevin Durant [O] (-125), Julian Phillips [DTD] (-5)
+
+logged 6 picks to picks_log.csv (grade later with --score)
